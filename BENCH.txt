@@ -1,0 +1,9 @@
+clean         expected=93 correct=93 wrong=0 wrong_conf80=0 missed=0 invented=0
+rotated3      expected=93 correct=92 wrong=1 wrong_conf80=0 missed=0 invented=0
+rotated90     expected=93 correct=93 wrong=0 wrong_conf80=0 missed=0 invented=0
+rotated180    expected=93 correct=93 wrong=0 wrong_conf80=0 missed=0 invented=0
+rotated270    expected=93 correct=93 wrong=0 wrong_conf80=0 missed=0 invented=0
+low_quality   expected=93 correct=87 wrong=6 wrong_conf80=0 missed=0 invented=0
+noisy         expected=93 correct=7 wrong=67 wrong_conf80=13 missed=19 invented=0
+table         expected=93 correct=88 wrong=5 wrong_conf80=0 missed=0 invented=0
+missing_value expected=83 correct=83 wrong=0 wrong_conf80=0 missed=0 invented=0

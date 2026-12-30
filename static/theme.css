@@ -1,0 +1,17 @@
+:root{--paddy:#123d2c;--leaf:#2f7d4f;--paper:#f7f9f5;--ink:#1d241f;--turmeric:#c98a12;--clay:#a8432a;--rule:#cfd9cf}
+*{box-sizing:border-box}body{font:15px/1.6 "Noto Sans","Noto Sans Tamil","Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3{font-family:"Noto Serif","Noto Serif Tamil","Noto Serif Devanagari",Georgia,serif;color:var(--paddy);line-height:1.35}
+a{color:var(--leaf)}input,select,textarea,button{font:inherit;padding:7px 10px;border:1px solid #9fb0a2;border-radius:3px;background:#fff;color:var(--ink)}
+button{background:var(--paddy);border-color:var(--paddy);color:#fff;cursor:pointer}:focus-visible{outline:3px solid var(--turmeric);outline-offset:2px}
+fieldset{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--leaf)}
+body{padding:0 0 40px 232px!important;margin:0!important;max-width:none!important}
+aside{position:fixed;inset:0 auto 0 0;width:232px;background:linear-gradient(#123d2c,#0b2a1e);color:#fff;padding:22px 14px;display:flex;flex-direction:column;gap:4px;z-index:3}
+aside b{font:700 21px "Noto Serif",Georgia,serif;padding:0 10px}aside small{opacity:.75;padding:0 10px 18px}
+aside a{display:flex;gap:12px;align-items:center;color:#dcebe1;text-decoration:none;padding:10px;border-radius:8px}aside a:hover,aside a[aria-current]{background:#2f7d4f;color:#fff}aside svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
+body>p:has(>button){position:absolute;right:24px;top:14px;margin:0}body>p>button{background:#fff;color:var(--paddy);border-color:var(--rule)}#lg{position:absolute;right:140px;top:14px}
+body>:not(aside,header,main,p:has(>button),#lg,script,style,link){margin-left:28px;margin-right:28px}body>h1{margin-top:64px}
+header{padding-top:62px!important}button,input,select,textarea{border-radius:8px}
+#f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px;max-width:1100px}fieldset,article{border-radius:12px;box-shadow:0 1px 3px #123d2c14}
+@media(max-width:700px){body{padding-left:0!important}aside{position:static;width:auto;flex-direction:row;flex-wrap:wrap;padding:12px}aside small{display:none}aside b{width:100%}#lg{right:auto;left:14px;top:auto;position:static;margin:8px 14px}body>p:has(>button){position:static;float:right;margin:8px}body>h1{margin-top:12px}header{padding-top:12px!important}}
+@media print{aside{display:none}body{padding:0!important}}
+body>a{display:inline-block;margin-top:64px!important;margin-right:0!important}body>a~h1{margin-top:12px}

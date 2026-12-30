@@ -1,0 +1,181 @@
+cases	Cases	வழக்குகள்	मामले
+intake	Intake	பதிவு	पंजीकरण
+review	Review findings	முரண்பாடுகளை ஆய்வு செய்	विसंगतियाँ जाँचें
+admin	Administration	நிர்வாகம்	प्रशासन
+signout	Sign out	வெளியேறு	साइन आउट
+tag	Every record matters.	ஒவ்வொரு ஆவணமும் முக்கியம்.	हर अभिलेख मायने रखता है।
+total	Total cases	மொத்த வழக்குகள்	कुल मामले
+ocr	Awaiting evidence review	சான்று ஆய்வு நிலுவை	साक्ष्य जाँच बाकी
+open	Unresolved discrepancies	தீர்க்கப்படாத முரண்பாடுகள்	अनसुलझी विसंगतियाँ
+miss	Missing evidence	விடுபட்ட சான்றுகள்	अनुपलब्ध साक्ष्य
+todo	Pending follow-ups	நிலுவைப் பணிகள்	लंबित कार्य
+confirm	Values to confirm	உறுதிசெய்ய வேண்டியவை	पुष्टि योग्य मान
+findings	Findings to review	ஆய்வுக்குரியவை	जाँच योग्य निष्कर्ष
+ready	Ready for report	அறிக்கைக்குத் தயார்	रिपोर्ट के लिए तैयार
+case	Case	வழக்கு	मामला
+farmer	Farmer	விவசாயி	किसान
+stage	Stage	நிலை	चरण
+note	Findings require human verification. This is not an eligibility or compensation decision.	முரண்பாடுகளை மனிதர் சரிபார்க்க வேண்டும். இது தகுதி அல்லது இழப்பீட்டு முடிவு அல்ல.	निष्कर्षों की मानवीय जाँच आवश्यक है। यह पात्रता या मुआवज़े का निर्णय नहीं है।
+print	Print or save as PDF	அச்சிடு அல்லது PDF ஆகச் சேமி	प्रिंट करें या PDF सहेजें
+check	Check OCR values	OCR மதிப்புகளைச் சரிபார்	OCR मान जाँचें
+evidence	Evidence	சான்றுகள்	साक्ष्य
+fixes	Corrections	திருத்தங்கள்	सुधार
+none	None.	எதுவும் இல்லை.	कोई नहीं।
+and	and	மற்றும்	और
+page	page	பக்கம்	पृष्ठ
+hand	entered by hand, no source document	கையால் உள்ளிடப்பட்டது, மூல ஆவணம் இல்லை	हाथ से दर्ज, कोई स्रोत दस्तावेज़ नहीं
+original	Open original	மூல ஆவணத்தைத் திற	मूल फ़ाइल खोलें
+generated	Generated	உருவாக்கப்பட்டது	तैयार किया गया
+t_confirm	Confirm {x} OCR value(s)	{x} OCR மதிப்புகளை உறுதிசெய்	{x} OCR मान की पुष्टि करें
+t_review	Review rule {x} finding	விதி {x} முரண்பாட்டை ஆய்வு செய்	नियम {x} का निष्कर्ष जाँचें
+t_more	Collect more evidence for {x}	{x} க்கு கூடுதல் சான்று சேகரி	{x} के लिए और साक्ष्य जुटाएँ
+t_field	Collect missing field: {x}	விடுபட்ட தகவலைச் சேகரி: {x}	अनुपलब्ध जानकारी जुटाएँ: {x}
+t_doc	Collect missing document: {x}	விடுபட்ட ஆவணத்தைச் சேகரி: {x}	अनुपलब्ध दस्तावेज़ जुटाएँ: {x}
+t_alert	Another record needs reviewer attention	மற்றொரு பதிவை ஆய்வாளர் பார்க்க வேண்டும்	एक अन्य अभिलेख पर समीक्षक का ध्यान चाहिए
+Awaiting review	Awaiting review	ஆய்வு நிலுவை	समीक्षा बाकी
+Verified discrepancy	Verified discrepancy	முரண்பாடு உறுதி	विसंगति सत्यापित
+False alarm	False alarm	தவறான எச்சரிக்கை	गलत चेतावनी
+More evidence requested	More evidence requested	கூடுதல் சான்று கோரப்பட்டது	और साक्ष्य माँगा गया
+Superseded	Superseded	மாற்றப்பட்டது	प्रतिस्थापित
+Cultivation record	Cultivation record	சாகுபடிப் பதிவு	खेती अभिलेख
+Land record	Land record	நிலப் பதிவு	भूमि अभिलेख
+Assessment record	Assessment record	மதிப்பீட்டுப் பதிவு	आकलन अभिलेख
+Photo	Photo	புகைப்படம்	फ़ोटो
+Survey_No	Survey number	சர்வே எண்	सर्वे संख्या
+Crop	Crop	பயிர்	फ़सल
+Season	Season	பருவம்	मौसम
+Farmer_Name	Farmer name	விவசாயி பெயர்	किसान का नाम
+Assessment_Date	Assessment date	மதிப்பீட்டுத் தேதி	आकलन तिथि
+Sign in	Sign in	உள்நுழை	साइन इन
+Name	Name	பெயர்	नाम
+Password	Password	கடவுச்சொல்	पासवर्ड
+Sign-in failed	Sign-in failed	உள்நுழைய முடியவில்லை	साइन इन विफल
+err	Could not save. Check the entry.	சேமிக்க முடியவில்லை. உள்ளீட்டைச் சரிபார்க்கவும்.	सहेजा नहीं गया। प्रविष्टि जाँचें।
+Saved	Saved	சேமிக்கப்பட்டது	सहेजा गया
+Review findings	Review findings	முரண்பாடுகளை ஆய்வு செய்	विसंगतियाँ जाँचें
+Cases	Cases	வழக்குகள்	मामले
+Intake and evidence	Intake and evidence	பதிவும் சான்றும்	पंजीकरण और साक्ष्य
+Administration	Administration	நிர்வாகம்	प्रशासन
+Check OCR values for the case below	Check OCR values for the case below	கீழுள்ள வழக்கின் OCR மதிப்புகளைச் சரிபார்	नीचे के मामले के OCR मान जाँचें
+Register farmer	Register farmer	விவசாயியைப் பதிவு செய்	किसान पंजीकृत करें
+Record consent	Record consent	ஒப்புதலைப் பதிவு செய்	सहमति दर्ज करें
+Create case	Create case	வழக்கை உருவாக்கு	मामला बनाएँ
+Upload evidence	Upload evidence	சான்றைப் பதிவேற்று	साक्ष्य अपलोड करें
+Enter a field from a document	Enter a field from a document	ஆவணத்திலிருந்து தகவலை உள்ளிடு	दस्तावेज़ से जानकारी दर्ज करें
+Read a file with OCR	Read a file with OCR	OCR மூலம் கோப்பைப் படி	OCR से फ़ाइल पढ़ें
+Confirm or reject a suggestion	Confirm or reject a suggestion	பரிந்துரையை ஏற்கவும் அல்லது நிராகரிக்கவும்	सुझाव स्वीकारें या अस्वीकारें
+Correct a field	Correct a field	தகவலைத் திருத்து	जानकारी सुधारें
+Look up a case	Look up a case	வழக்கைத் தேடு	मामला खोजें
+Show case	Show case	வழக்கைக் காட்டு	मामला दिखाएँ
+Case ID	Case ID	வழக்கு எண்	मामला आईडी
+Full_Name	Full name	முழுப் பெயர்	पूरा नाम
+Preferred_Language	Preferred language	விருப்ப மொழி	पसंदीदा भाषा
+Village	Village	கிராமம்	गाँव
+Taluk	Taluk	வட்டம்	तालुक
+District	District	மாவட்டம்	ज़िला
+Farmer_ID	Farmer ID	விவசாயி எண்	किसान आईडी
+given	Consent given	ஒப்புதல்	सहमति
+yes	yes	ஆம்	हाँ
+no	no	இல்லை	नहीं
+Holder_Type	Holder type	உரிமை வகை	धारक प्रकार
+Owner	Owner	உரிமையாளர்	मालिक
+Tenant	Tenant	குத்தகைதாரர்	पट्टेदार
+Sharecropper	Sharecropper	பங்கு விவசாயி	बटाईदार
+Subdivision	Subdivision	உட்பிரிவு	उपविभाग
+Area_Acres	Area (acres)	பரப்பு (ஏக்கர்)	क्षेत्रफल (एकड़)
+Kuruvai	Kuruvai	குறுவை	कुरुवई
+Samba	Samba	சம்பா	सांबा
+Damage_Type	Damage type	சேத வகை	क्षति प्रकार
+Period_From	From date	தொடக்கத் தேதி	आरंभ तिथि
+Period_To	To date	முடிவுத் தேதி	अंतिम तिथि
+Coordinator	Coordinator	ஒருங்கிணைப்பாளர்	समन्वयक
+type	Document type	ஆவண வகை	दस्तावेज़ प्रकार
+label	Source	மூலம்	स्रोत
+Evidence_ID	Evidence ID	சான்று எண்	साक्ष्य आईडी
+Field_Name	Field	தகவல்	जानकारी
+value	Value	மதிப்பு	मान
+snippet	Text on the page	பக்கத்தில் உள்ள உரை	पृष्ठ का पाठ
+bbox	Box (x,y,w,h)	பெட்டி (x,y,w,h)	बॉक्स (x,y,w,h)
+Suggestion_ID	Suggestion ID	பரிந்துரை எண்	सुझाव आईडी
+decision	Decision	முடிவு	निर्णय
+accept	Accept	ஏற்கிறேன்	स्वीकारें
+reject	Reject	நிராகரி	अस्वीकारें
+Accept	Accept	ஏற்கிறேன்	स्वीकारें
+Reject	Reject	நிராகரி	अस्वीकारें
+accepted	accepted	ஏற்கப்பட்டது	स्वीकृत
+rejected	rejected	நிராகரிக்கப்பட்டது	अस्वीकृत
+Field_ID	Field ID	தகவல் எண்	जानकारी आईडी
+reason	Reason	காரணம்	कारण
+Cultivator_Name	Cultivator name	பயிரிடுபவர் பெயர்	खेतिहर का नाम
+Receipt	Receipt	ரசீது	रसीद
+Application	Application	விண்ணப்பம்	आवेदन
+Field note	Field note	களக் குறிப்பு	क्षेत्र टिप्पणी
+Cultivation	Cultivation	சாகுபடி	खेती
+Land	Land	நிலம்	भूमि
+Assessment	Assessment	மதிப்பீடு	आकलन
+Back to intake	Back to intake	பதிவுக்குத் திரும்பு	पंजीकरण पर लौटें
+Check values against the source	Check values against the source	மூலத்துடன் மதிப்புகளைச் சரிபார்	स्रोत से मान मिलाएँ
+Type what the page says, even if it disagrees with other records. The OCR score is not the chance that a value is right.	Type what the page says, even if it disagrees with other records. The OCR score is not the chance that a value is right.	பிற பதிவுகளுடன் முரண்பட்டாலும் பக்கத்தில் உள்ளதையே உள்ளிடவும். OCR மதிப்பெண் சரியாக இருக்கும் வாய்ப்பு அல்ல.	अन्य अभिलेखों से अलग हो तब भी पृष्ठ पर लिखा ही भरें। OCR स्कोर सही होने की संभावना नहीं है।
+OCR read	OCR read	OCR படித்தது	OCR ने पढ़ा
+score	score	மதிப்பெண்	स्कोर
+Value on the page	Value on the page	பக்கத்தில் உள்ள மதிப்பு	पृष्ठ पर मान
+Open original	Open original	மூல ஆவணத்தைத் திற	मूल फ़ाइल खोलें
+Low OCR score	Low OCR score	குறைந்த OCR மதிப்பெண்	कम OCR स्कोर
+Differs from another record	Differs from another record	மற்றொரு பதிவுடன் வேறுபடுகிறது	दूसरे अभिलेख से भिन्न
+This file gives two values	This file gives two values	இக்கோப்பில் இரு மதிப்புகள்	इस फ़ाइल में दो मान
+Invalid format for this field	Invalid format for this field	தவறான வடிவம்	अमान्य प्रारूप
+No source image	No source image	மூலப் படம் இல்லை	स्रोत चित्र नहीं
+A person decides which record is right.	A person decides which record is right.	எது சரி என்பதை மனிதரே முடிவு செய்வார்.	सही अभिलेख व्यक्ति तय करता है।
+Choose a finding to compare its sources.	Choose a finding to compare its sources.	ஒப்பிட ஒரு முரண்பாட்டைத் தேர்வு செய்யவும்.	तुलना हेतु एक निष्कर्ष चुनें।
+Completeness gaps	Completeness gaps	விடுபட்டவை	अधूरी जानकारी
+Missing field	Missing field	விடுபட்ட தகவல்	अनुपलब्ध जानकारी
+Missing document	Missing document	விடுபட்ட ஆவணம்	अनुपलब्ध दस्तावेज़
+Check both original records.	Check both original records.	இரு மூல ஆவணங்களையும் சரிபார்க்கவும்.	दोनों मूल अभिलेख जाँचें।
+Your decision	Your decision	உங்கள் முடிவு	आपका निर्णय
+Record decision	Record decision	முடிவைப் பதிவு செய்	निर्णय दर्ज करें
+Comment	Comment	கருத்து	टिप्पणी
+Entered by hand. No page image.	Entered by hand. No page image.	கையால் உள்ளிடப்பட்டது.	हाथ से दर्ज।
+R01	Survey numbers differ	சர்வே எண்கள் வேறுபடுகின்றன	सर्वे संख्याएँ भिन्न
+R02	Subdivisions differ	உட்பிரிவுகள் வேறுபடுகின்றன	उपविभाग भिन्न
+R03	Crops differ	பயிர்கள் வேறுபடுகின்றன	फ़सलें भिन्न
+R04	Seasons differ	பருவங்கள் வேறுபடுகின்றன	मौसम भिन्न
+R05	Date is outside the season	தேதி பருவத்திற்கு வெளியே	तिथि मौसम से बाहर
+R07	Possible duplicate case	இரட்டை வழக்கு இருக்கலாம்	संभावित दोहरा मामला
+R08	Cultivator names differ	பயிரிடுபவர் பெயர்கள் வேறுபடுகின்றன	खेतिहर के नाम भिन्न
+user	User	பயனர்	उपयोगकर्ता
+disable	Disable user	பயனரை முடக்கு	उपयोगकर्ता बंद करें
+assign	Assign case	வழக்கை ஒதுக்கு	मामला सौंपें
+name	Name	பெயர்	नाम
+password	Password	கடவுச்சொல்	पासवर्ड
+role	Role	பங்கு	भूमिका
+Save	Save	சேமி	सहेजें
+Sign out	Sign out	வெளியேறு	साइन आउट
+rule	rule	விதி	नियम
+Page image not available, so no highlight.	Page image not available, so no highlight.	பக்கப் படம் இல்லை; சிறப்பித்துக் காட்ட முடியாது.	पृष्ठ चित्र उपलब्ध नहीं; हाइलाइट नहीं होगा।
+Not found or not allowed	Not found or not allowed	கிடைக்கவில்லை அல்லது அனுமதி இல்லை	नहीं मिला या अनुमति नहीं
+From voice intake. No page image.	From voice intake. No page image.	குரல் பதிவிலிருந்து. பக்கப் படம் இல்லை.	आवाज़ से दर्ज। पृष्ठ चित्र नहीं।
+Fill by voice (optional)	Fill by voice (optional)	குரலில் நிரப்பு (விருப்பம்)	बोलकर भरें (वैकल्पिक)
+Voice consent	Voice consent	குரல் பதிவு ஒப்புதல்	आवाज़ रिकॉर्डिंग सहमति
+Audio is temporarily processed for transcription.	Audio is temporarily processed for transcription.	எழுத்தாக மாற்ற ஒலி தற்காலிகமாகச் செயலாக்கப்படும்.	लिखित रूप के लिए ऑडियो अस्थायी रूप से संसाधित होता है।
+The transcript is used to prepare case details.	The transcript is used to prepare case details.	எழுத்து வடிவம் வழக்கு விவரங்களைத் தயாரிக்கப் பயன்படும்.	लिखित पाठ से मामले का विवरण तैयार होता है।
+Audio is discarded after processing.	Audio is discarded after processing.	செயலாக்கத்திற்குப் பின் ஒலி நீக்கப்படும்.	संसाधन के बाद ऑडियो हटा दिया जाता है।
+Manual intake remains available.	Manual intake remains available.	கையால் பதிவு செய்யலாம்.	हाथ से दर्ज करना उपलब्ध रहेगा।
+TEST MODE: the recording is not listened to. A fixed sample sentence is returned.	TEST MODE: the recording is not listened to. A fixed sample sentence is returned.	சோதனை நிலை: பதிவு கேட்கப்படாது. ஒரு நிலையான மாதிரி வாக்கியமே வரும்.	परीक्षण मोड: रिकॉर्डिंग नहीं सुनी जाती। एक तय नमूना वाक्य मिलता है।
+The farmer agrees to voice recording	The farmer agrees to voice recording	விவசாயி குரல் பதிவுக்கு ஒப்புக்கொள்கிறார்	किसान आवाज़ रिकॉर्डिंग से सहमत है
+No, type instead	No, type instead	வேண்டாம், தட்டச்சு செய்	नहीं, टाइप करें
+Stop recording	Stop recording	பதிவை நிறுத்து	रिकॉर्डिंग रोकें
+Voice draft	Voice draft	குரல் வரைவு	आवाज़ मसौदा
+Detected language	Detected language	கண்டறிந்த மொழி	पहचानी गई भाषा
+Check every value below. Empty values were not heard.	Check every value below. Empty values were not heard.	கீழுள்ள ஒவ்வொரு மதிப்பையும் சரிபார்க்கவும். காலியானவை கேட்கப்படவில்லை.	नीचे हर मान जाँचें। खाली मान सुनाई नहीं दिए।
+Discard voice draft	Discard voice draft	குரல் வரைவை நீக்கு	आवाज़ मसौदा हटाएँ
+I read these values to the farmer and they confirmed them	I read these values to the farmer and they confirmed them	இவற்றை விவசாயிக்கு வாசித்தேன்; அவர் உறுதிப்படுத்தினார்	मैंने ये मान किसान को सुनाए और उन्होंने पुष्टि की
+bystage	Cases by stage	நிலை வாரியாக வழக்குகள்	चरण अनुसार मामले
+byrule	Open discrepancies by rule	விதி வாரியாகத் திறந்த முரண்பாடுகள்	नियम अनुसार खुली विसंगतियाँ
+bytask	Follow-ups by type	வகை வாரியாகப் பணிகள்	प्रकार अनुसार कार्य
+search	Search case or farmer	வழக்கு அல்லது விவசாயியைத் தேடு	मामला या किसान खोजें
+Intake	Intake	பதிவு	पंजीकरण
+Every record matters.	Every record matters.	ஒவ்வொரு ஆவணமும் முக்கியம்.	हर अभिलेख मायने रखता है।
+Replay needs a case ID that starts with NS-. An EV- ID is an evidence ID.	Replay needs a case ID that starts with NS-. An EV- ID is an evidence ID.	ரீப்ளேவுக்கு NS- எனத் தொடங்கும் வழக்கு எண் தேவை. EV- என்பது சான்று எண்.	रीप्ले के लिए NS- से शुरू होने वाली मामला आईडी चाहिए। EV- साक्ष्य आईडी है।
+No case with this ID is available to you. Check the ID or ask a manager to assign it.	No case with this ID is available to you. Check the ID or ask a manager to assign it.	இந்த எண்ணில் உங்களுக்கான வழக்கு இல்லை. எண்ணைச் சரிபார்க்கவும் அல்லது ஒதுக்கீடு கேட்கவும்.	इस आईडी का कोई मामला आपके लिए उपलब्ध नहीं। आईडी जाँचें या सौंपने को कहें।
+Case not found	Case not found	வழக்கு கிடைக்கவில்லை	मामला नहीं मिला
+Not in the known crop list	Not in the known crop list	அறிந்த பயிர்ப் பட்டியலில் இல்லை	ज्ञात फ़सल सूची में नहीं

@@ -1,0 +1,29 @@
+issue_id,case_id,pair_case_id,rule_code,record_type,deviant_source,description
+ISS-001,NS-1002,,R04,finding,Assessment,Season differs: Kuruvai vs Samba
+ISS-002,NS-1003,,R03,finding,Assessment,Crop differs: Paddy vs Groundnut
+ISS-003,NS-1005,,R08,known_false_positive,Assessment,Initial instead of given name (same person); engine expected to over-flag
+ISS-004,NS-1006,,R08,known_false_positive,Assessment,Word order swapped (same person); engine expected to over-flag
+ISS-005,NS-1007,,R09,gap,-,Missing document: Photo
+ISS-006,NS-1008,,R09,gap,-,Missing document: Land record
+ISS-007,NS-1009,,R09,gap,-,Missing document: Photo
+ISS-008,NS-1010,,R02,finding,Land,Subdivision differs: 4B vs 4A
+ISS-009,NS-1011,,-,should_not_flag,Assessment,Format variants only: 0203/4b vs 203/4B
+ISS-010,NS-1013,,R05,finding,Assessment,Assessment date 2026-12-11 outside Kuruvai window
+ISS-011,NS-1014,,R01,finding,Land,Survey number differs: 230 vs 275
+ISS-012,NS-1015,,R04,finding,Assessment,Season differs: Kuruvai vs Samba
+ISS-013,NS-1020,,R08,finding,Assessment,Cultivator differs: Parvathi Chinnasamy vs Kumar Chinnasamy
+ISS-014,NS-1021,,R06,gap,Assessment,Missing field: Assessment_Date
+ISS-015,NS-1024,,-,should_not_flag,Assessment,Rice vs Paddy: same crop
+ISS-016,NS-1025,,R03,finding,Assessment,Crop differs: Black gram vs Groundnut
+ISS-017,NS-1027,,R06,gap,Assessment,Missing field: Assessment_Date
+ISS-018,NS-1029,,R09,gap,-,Missing document: Land record
+ISS-019,NS-1030,,R02,finding,Land,Subdivision differs: 1B vs 1A
+ISS-020,NS-1032,,R01,finding,Land,Survey number differs: 391 vs 378
+ISS-021,NS-1033,,-,should_not_flag,Assessment,Name differs only in case and spacing
+ISS-022,NS-1036,,R02,finding,Land,Subdivision differs: 3C vs 3B
+ISS-023,NS-1038,,R06,gap,Assessment,Missing field: Assessment_Date
+ISS-024,NS-1042,,R05,finding,Assessment,Assessment date 2026-12-08 outside Kuruvai window
+ISS-025,NS-1044,,R08,finding,Assessment,Cultivator differs: Bala Subramani vs Senthil Govindan
+ISS-026,NS-1050,,R02,finding,Land,Subdivision differs: 1A vs 1B
+ISS-027,NS-1016,NS-1019,R07,finding,Cross-case,Same survey/crop/season registered in two cases (same farmer)
+ISS-028,NS-1017,NS-1031,R07,finding,Cross-case,Same survey/crop/season registered in two cases (different farmers)

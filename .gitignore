@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+store/
+demo_run/
+demo/
+findings.csv
+gaps.csv
+VERIFY_RESULTS*.txt
+.env
